@@ -4,7 +4,7 @@
 
 module "instance_profile" {
   source  = "tedilabs/account/aws//modules/iam-role"
-  version = "~> 0.35.0"
+  version = "~> 0.37.0"
 
   count = var.default_instance_profile.enabled ? 1 : 0
 
